@@ -12,6 +12,14 @@ module.exports = {
         foreground: "var(--foreground)",
       },
     },
+    colors: {
+      mine: {
+        primary: "#EEEEEE", //putih
+        accent: "#00ADB5", //biru
+        secondary: "#393E46", //abu-abu
+        dark: "#222831",
+      }
+    }
   },
   plugins: [],
 };
